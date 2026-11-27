@@ -1,0 +1,6 @@
+This is my Cyber Security Project.
+
+Project Name: File Integrity Checker
+
+This project uses Python and SHA-256
+to detect unauthorized file modifications.
